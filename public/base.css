@@ -1,96 +1,84 @@
 body {
-	font-family: 'Open Sans', Helvetica, Arial, sans-serif;
-	background-color: #494949;
-	color: #ffffff;
+  font-family: "Open Sans", Helvetica, Arial, sans-serif;
+  background-color: #494949;
+  color: #ffffff;
 }
 .authenticated body {
-	background-color: #cb5599;
+  background-color: #cb5599;
 }
 .error body {
-	background-color: #E6615D;
+  background-color: #e6615d;
 }
 .main {
-	max-width: 640px;
-	margin: 2em auto;
+  max-width: 640px;
+  margin: 2em auto;
 }
 .top {
-	text-align: center;
+  text-align: center;
 }
-#st-logo: {
-	display: inline-block;
+#st-logo {
+  display: inline-block;
 }
 h1 {
-	font-weight: 800;
+  font-weight: 800;
 }
 .content {
-	margin-top: 2em;
-	text-align: center;
+  margin-top: 2em;
+  text-align: center;
 }
 .details {
-	text-align: left;
-	position: relative;
+  text-align: left;
+  position: relative;
 }
 .details div {
-	margin: 0.5em 0;
+  margin: 0.5em 0;
 }
 .details label {
-	display: inline-block;
-	text-align: right;
-	width: 50%;
-	border-right: 1px solid rgba(255, 255, 255, 0.4);
-	padding-right: 10px;
-	margin-right: 10px;
-	margin-left: -11px;
+  display: inline-block;
+  text-align: right;
+  width: 50%;
+  border-right: 1px solid rgba(255, 255, 255, 0.4);
+  padding-right: 10px;
+  margin-right: 10px;
+  margin-left: -11px;
 }
 .details span {
-	display: inline-block;
-	font-weight: lighter;
+  display: inline-block;
+  font-weight: lighter;
 }
 .btn.call-to-action {
-	display: inline-block;
-	width: 50%;
-	margin: 1em 25%;
-	padding: 1em 0;
-	font-size: 20px;
-	font-family: 'Open Sans', sans-serif;
-	text-decoration: none;
-	text-align: center;
-	border-radius: 5px;
-	border: none;
-	background-color: #ffffff;
-	color: #494949;
+  display: inline-block;
+  width: 50%;
+  margin: 1em 25%;
+  padding: 1em 0;
+  font-size: 20px;
+  font-family: "Open Sans", sans-serif;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 5px;
+  border: none;
+  background-color: #ffffff;
+  color: #494949;
+  cursor: pointer;
 }
 .authenticated .btn.call-to-action {
-	color: #cb5599;
+  color: #cb5599;
 }
 .feature-examples {
-	width: 100%;
-	position: relative;
-	margin: 3em 0;
+  width: 100%;
+  position: relative;
+  margin: 3em 0;
 }
 .feature-examples .col {
-	display: inline-block;
-	width: 50%;
-	position: relative;
-	text-align: center;
-}
-.feature-examples .col+.col {
-	margin-right: 0;
-	margin-left: -1px;
-	border-left: 1px solid rgba(255,255,255,0.5);
-}
-.feature-examples .disabled h3 {
-	text-decoration: line-through;
-}
-.feature-examples .disabled > * {
-	opacity: 0.5;
+  position: relative;
+  text-align: center;
 }
 .feature-examples h4 {
-	margin-bottom: 0.5em;
+  margin-bottom: 0.5em;
 }
 .feature-examples .details {
-	font-size: 0.8em;
+  font-size: 0.8em;
 }
 .feature-examples .details p {
-	text-align: center;
+  text-align: center;
 }
