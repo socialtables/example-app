@@ -108,14 +108,11 @@ test("full login flow signs the user in, and logout signs them out", async () =>
   assert.match(html, /Test User/);
   assert.match(html, /\(no current events\)/);
   assert.match(html, /\(no upcoming events\)/);
-  assert.match(html, /<form method="post" action="\/logout">/);
+  assert.match(html, /<a href="\/logout"/);
 
-  const logout = await fetch(`${appURL}/logout`, {
-    method: "POST",
-    redirect: "manual",
-    headers: { cookie: cookieHeader(jar) },
-  });
+  const logout = await get("/logout", jar);
   assert.equal(logout.status, 302);
+  assert.equal(logout.headers.get("location"), "/");
   saveCookies(jar, logout);
 
   const afterLogout = await get("/", jar);
@@ -148,7 +145,7 @@ test("failed token exchange shows an error", async () => {
   assert.match(await response.text(), /failed to get an access token/);
 });
 
-test("logout is not available as GET", async () => {
-  const response = await get("/logout");
+test("logout is not available as POST", async () => {
+  const response = await fetch(`${appURL}/logout`, { method: "POST", redirect: "manual" });
   assert.equal(response.status, 404);
 });

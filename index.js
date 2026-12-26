@@ -162,10 +162,11 @@ function createApp(config) {
   });
 
   /**
-   * Logout simply clears the session. It is a POST so other sites
-   * cannot log users out with a link or image tag.
+   * Logout simply clears the session. The sameSite=lax cookie stops other
+   * sites logging users out with images or forms, though a link that someone
+   * clicks still can.
    */
-  app.post("/logout", function (req, res) {
+  app.get("/logout", function (req, res) {
     req.session = null;
     res.redirect("/");
   });
